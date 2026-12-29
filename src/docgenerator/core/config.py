@@ -1,3 +1,3 @@
 ﻿# Конфигурация DocGenerator
-DEFAULT_FORMAT = "md"
+DEFAULT_FORMAT = "pdf"
 MAX_DEPTH = 5
