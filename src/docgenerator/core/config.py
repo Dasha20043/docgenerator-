@@ -1,3 +1,3 @@
-﻿# Конфигурация DocGenerator
-DEFAULT_FORMAT = "pdf"
-MAX_DEPTH = 5
+﻿# Конфигурация DocGenerator (конфликт разрешён)
+DEFAULT_FORMAT = "html"
+MAX_DEPTH = 10
