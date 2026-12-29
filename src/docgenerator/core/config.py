@@ -1,3 +1,3 @@
 ﻿# Конфигурация DocGenerator
-DEFAULT_FORMAT = "md"
-MAX_DEPTH = 5
+DEFAULT_FORMAT = "html"
+MAX_DEPTH = 10
